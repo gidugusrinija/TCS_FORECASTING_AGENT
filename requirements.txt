@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+python-dotenv
+pydantic
+sqlalchemy
+mysql-connector-python
+langchain>=0.2.0,<0.3.0
+langchain-community>=0.2.0,<0.3.0
+langchain-core>=0.2.0,<0.3.0
+langchain-openai<0.2.0
+langchain-groq
+pypdf
+sentence-transformers
+chromadb
+requests
+python-multipart
